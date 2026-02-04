@@ -14,7 +14,7 @@ A full-stack real estate marketplace built with React, Node.js, Express.js, and 
 <br>
 
 <div align="center">
-  <h3>Property Listing Page</h3>
+  <h3>Listing Page</h3>
   <img src="images/real2.png" alt="Property Listing Page" style="max-width: 100%; height: auto;" />
 </div>
 
