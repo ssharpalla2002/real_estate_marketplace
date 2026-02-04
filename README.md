@@ -6,11 +6,24 @@ A full-stack real estate marketplace built with React, Node.js, Express.js, and 
 
 ## Project Images
 
-![Home Page](images/real1.png)
+<div align="center">
+  <h3>Home Page</h3>
+  <img src="images/real1.png" alt="Home Page" style="max-width: 100%; height: auto;" />
+</div>
 
-![Property Listing Page](images/real2.png)
+<br>
 
-![Chat Page](images/real3.png)
+<div align="center">
+  <h3>Property Listing Page</h3>
+  <img src="images/real2.png" alt="Property Listing Page" style="max-width: 100%; height: auto;" />
+</div>
+
+<br>
+
+<div align="center">
+  <h3>Property Page</h3>
+  <img src="images/real3.png" alt="Chat Page" style="max-width: 100%; height: auto;" />
+</div>
 
 ---
 
